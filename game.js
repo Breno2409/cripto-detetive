@@ -52,27 +52,27 @@ btnSom.onclick = () => {
 
 document.getElementById("btnComecar").onclick = () => {
   if (!ctx) btnSom.click();
-  document.getElementById("intro").style.display = "none";
+  document.getElementById("telaIntroducao").style.display = "none";
   criarFase(0);
 };
 
 function criarFase(i) {
   const [titulo, enigma, cifra, respostas, vilao, heroi] = niveis[i];
-  document.getElementById("progresso").textContent = `Nível ${i + 1} de 7`;
+  document.getElementById("contadorProgresso").textContent = `Nível ${i + 1} de 7`;
 
   const div = document.createElement("div");
-  div.className = "box";
+  div.className = "fase-box";
   div.innerHTML = `
-    <span class="etiqueta">${titulo}</span>
-    <p>${enigma}</p>
-    <span class="cifra">${cifra}</span>
-    <div class="resposta-linha"><input placeholder="Sua resposta..."><button>Enviar</button></div>
+    <span class="etiqueta-fase">${titulo}</span>
+    <p class="paragrafoEnigma">${enigma}</p>
+    <span class="cifra-destaque">${cifra}</span>
+    <div class="area-resposta"><input type="text" placeholder="Sua resposta..."><button>Enviar</button></div>
     <p class="erro"></p>
-    <div class="dialogo" style="display:none"><p class="vilao">${vilao}</p><p class="heroi">${heroi}</p></div>
+    <div class="dialogo-pos-enigma" style="display:none"><p class="fala-assassino">${vilao}</p><p class="fala-detetive">${heroi}</p></div>
   `;
-  document.getElementById("fases").appendChild(div);
+  document.getElementById("areaFases").appendChild(div);
 
-  const [input, btn, erro, dialogo] = div.querySelectorAll("input, button, .erro, .dialogo");
+  const [input, btn, erro, dialogo] = div.querySelectorAll("input, button, .erro, .dialogo-pos-enigma");
   input.focus();
 
   btn.onclick = () => {
@@ -82,7 +82,7 @@ function criarFase(i) {
       input.disabled = btn.disabled = true;
       dialogo.style.display = "block";
       setTimeout(() => {
-        i < 6 ? criarFase(i + 1) : (document.getElementById("progresso").textContent = "Caso Solucionado!", document.getElementById("desfecho").style.display = "block");
+        i < 6 ? criarFase(i + 1) : (document.getElementById("contadorProgresso").textContent = "Caso Solucionado!", document.getElementById("telaDesfecho").style.display = "block");
         window.scrollTo(0, document.body.scrollHeight);
       }, 900);
     } else {
