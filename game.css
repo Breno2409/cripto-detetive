@@ -36,23 +36,6 @@ body {
   gap: 12px;
 }
 
-.btn-som {
-  background-image: none;
-  background-color: #161b22;
-  border: 1px solid #30363d;
-  color: #d4af37;
-  font-family: 'Courier Prime', monospace;
-  font-size: 13px;
-  padding: 6px 12px;
-  border-radius: 6px;
-  text-transform: none;
-  cursor: pointer;
-}
-
-.btn-som:hover {
-  border-color: #d4af37;
-}
-
 .btn-voltar {
   background-color: #161b22;
   border: 1px solid #30363d;
@@ -195,6 +178,24 @@ button:hover:not(:disabled), .btn-principal:hover {
 button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+/* Mantido abaixo de button para preservar o estilo discreto do botão de som */
+.btn-som {
+  background-image: none;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  color: #d4af37;
+  font-family: 'Courier Prime', monospace;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.btn-som:hover {
+  border-color: #d4af37;
 }
 
 .btn-principal {
