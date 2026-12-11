@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(rgba(13, 17, 23, 0.8), rgba(13, 17, 23, 0.8)), url('fundo-detetive.jpeg') center/cover fixed;
+  color: #e6edf3;
+  font-family: 'Courier Prime', monospace;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.btn-som {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #161b22;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.menu {
+  max-width: 580px;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+  font-size: 40px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.caixa {
+  background: rgba(22, 27, 34, 0.92);
+  border: 1px solid #30363d;
+  border-left: 5px solid #d4af37;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+p {
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.dica {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.dica strong {
+  color: #d4af37;
+}
+
+.btn-start {
+  background: linear-gradient(to right, #b45309, #d97706);
+  border: 2px solid #fbbf24;
+  border-radius: 6px;
+  color: #fffbeb;
+  font-family: 'Special Elite', cursive;
+  font-size: 26px;
+  letter-spacing: 4px;
+  padding: 16px 45px;
+  text-transform: uppercase;
+  cursor: pointer;
+}

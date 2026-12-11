@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: 'Courier Prime', monospace;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.topo {
+  max-width: 780px;
+  margin: 0 auto 30px auto;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #30363d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.topo h1 {
+  font-family: 'Cinzel', serif;
+  color: #d4af37;
+  font-size: 26px;
+  letter-spacing: 3px;
+}
+
+.controles-topo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-som {
+  background-image: none;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  color: #d4af37;
+  font-family: 'Courier Prime', monospace;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.btn-som:hover {
+  border-color: #d4af37;
+}
+
+.btn-voltar {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  color: #d4af37;
+  text-decoration: none;
+  font-family: 'Special Elite', cursive;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.btn-voltar:hover {
+  border-color: #d4af37;
+  transform: scale(1.03);
+}
+
+#contadorProgresso {
+  color: #fbbf24;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+main {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.fase-box {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-top: 4px solid #d4af37;
+  border-radius: 8px;
+  padding: 28px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  animation: aparecer 0.4s ease;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.etiqueta-fase {
+  display: inline-block;
+  font-family: 'Special Elite', cursive;
+  color: #d4af37;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.contexto-texto {
+  color: #c9d1d9;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.pensamento-detetive {
+  background-color: rgba(212, 175, 55, 0.08);
+  border-left: 4px solid #d4af37;
+  padding: 15px 18px;
+  border-radius: 0 6px 6px 0;
+  color: #e6edf3;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+.pensamento-detetive strong {
+  display: block;
+  color: #fbbf24;
+  margin-bottom: 5px;
+}
+
+.paragrafoEnigma {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #e6edf3;
+}
+
+.cifra-destaque {
+  display: block;
+  background-color: #0d1117;
+  border: 1px dashed #d4af37;
+  color: #fbbf24;
+  font-size: 20px;
+  letter-spacing: 3px;
+  text-align: center;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 6px;
+}
+
+.area-resposta {
+  display: flex;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 12px 15px;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #e6edf3;
+  font-family: 'Courier Prime', monospace;
+  font-size: 16px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+input[type="text"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button, .btn-principal {
+  background-image: linear-gradient(to right, #b45309, #d97706);
+  border: 1px solid #fbbf24;
+  border-radius: 6px;
+  color: #fffbeb;
+  font-family: 'Special Elite', cursive;
+  font-size: 16px;
+  padding: 12px 24px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover:not(:disabled), .btn-principal:hover {
+  transform: scale(1.03);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-principal {
+  width: 100%;
+  text-align: center;
+  font-size: 18px;
+  padding: 15px;
+}
+
+.erro {
+  margin-top: 15px;
+  color: #ef4444;
+  font-weight: bold;
+}
+
+.dialogo-pos-enigma {
+  margin-top: 20px;
+  padding: 18px;
+  background-color: #0d1117;
+  border-left: 4px solid #3fb950;
+  border-radius: 0 6px 6px 0;
+}
+
+.fala-assassino {
+  color: #f87171;
+  margin-bottom: 10px;
+}
+
+.fala-detetive {
+  color: #93c5fd;
+}
+
+.desfecho-box {
+  border-top-color: #3fb950;
+}
+
+.desfecho-box h2 {
+  font-family: 'Cinzel', serif;
+  color: #3fb950;
+  margin-bottom: 15px;
+}
+
+.dialogo-final {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  padding: 18px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+}
+
+.dialogo-final p:first-child {
+  color: #f87171;
+  margin-bottom: 10px;
+}
+
+.dialogo-final p:last-child {
+  color: #93c5fd;
+}
+
+.rodape-acao {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px dashed #30363d;
+}
+
+.btn-voltar-rodape {
+  display: inline-block;
+  background-color: #161b22;
+  border: 1px solid #d4af37;
+  color: #fbbf24;
+  text-decoration: none;
+  font-family: 'Special Elite', cursive;
+  font-size: 15px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-voltar-rodape:hover {
+  background-color: rgba(212, 175, 55, 0.15);
+  transform: scale(1.03);
+}

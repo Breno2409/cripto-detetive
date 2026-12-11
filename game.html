@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cripto-detetive — O Caso da Mansão Blackwood</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Courier+Prime:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <header class="topo">
+        <a href="inicio.html" class="btn-voltar">← Início</a>
+        <h1>Cripto-detetive</h1>
+        <div class="controles-topo">
+            <button id="btnSom" class="btn-som" title="Ligar/Desligar Trilha">🔇 Som</button>
+            <span id="contadorProgresso">Introdução</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- CONTEXTO INICIAL E PENSAMENTO DO DETETIVE -->
+        <section id="telaIntroducao" class="fase-box intro-box">
+            <span class="etiqueta-fase">RELATÓRIO INICIAL — 02:15 DA MADRUGADA</span>
+            
+            <p class="contexto-texto">
+                Uma tempestade castiga a cidade. Você foi chamado às pressas à Mansão Blackwood após o desaparecimento do colecionador Victor Vance. No escritório revirado, não há sinais de arrombamento — apenas um terminal antigo piscando na mesa e sete envelopes lacrados deixados propositalmente pelo invasor.
+            </p>
+
+            <div class="pensamento-detetive">
+                <strong>Pensamento do Detetive:</strong>
+                <em>"Ele não queria apenas roubar... ele queria uma plateia. Cada envelope tem uma cifra diferente. Se eu entrar no jogo dele e decifrar cada pista, vou reconstruir os passos dele antes que deixe a cidade."</em>
+            </div>
+
+            <button id="btnComecar" class="btn-principal">Continuar para a Investigação</button>
+        </section>
+
+        <!-- CONTAINER ONDE OS 7 NÍVEIS SERÃO EXIBIDOS PROGRESSIVAMENTE -->
+        <section id="areaFases"></section>
+
+        <!-- DESFECHO FINAL -->
+        <section id="telaDesfecho" class="fase-box desfecho-box" style="display: none;">
+            <span class="etiqueta-fase">CASO ENCERRADO — CULPADO IDENTIFICADO</span>
+            <h2>O Rastro Chegou ao Fim</h2>
+            <p class="contexto-texto">
+                As sirenes cortam a neblina no Cais Sul. Ao cruzar todas as pistas — o chapéu deixado no salão, a chave mestra, o horário da fuga e o nome codificado no último envelope — as algemas finalmente se fecham nos pulsos de <strong>Arthur</strong>, o antigo sócio de Victor Vance.
+            </p>
+            <div class="dialogo-final">
+                <p><strong>Arthur (Assassino):</strong> "Impossível... você quebrou todas as minhas cifras em uma única noite!"</p>
+                <p><strong>Detetive:</strong> "Todo criminoso deixa uma assinatura, Arthur. A sua foi achar que era mais inteligente que a lei."</p>
+            </div>
+            <a href="inicio.html" class="btn-principal">Voltar ao Menu Principal</a>
+        </section>
+
+        <!-- BOTÃO FIXO PARA VOLTAR A QUALQUER MOMENTO -->
+        <div class="rodape-acao">
+            <a href="inicio.html" class="btn-voltar-rodape">← Voltar para a página inicial</a>
+        </div>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
